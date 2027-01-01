@@ -199,7 +199,7 @@ const useOrders = () => {
       }
 
       const uniqueResults = Array.from(
-        new Map(results.map((item) => [item.id, item])).values()
+        new Map(results.map((item) => [item.Order_id, item])).values()
       );
 
       uniqueResults.sort(
