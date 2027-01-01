@@ -1,5 +1,5 @@
 import React, { useEffect, useState } from "react";
-import { useNavigate } from "react-router-dom";
+import { useNavigate } from "react-router";
 import useUsers from "hooks/useUsers";
 import useAuth from "hooks/useAuth";
 import Alert from "components/Alert";

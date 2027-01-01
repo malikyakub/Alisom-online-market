@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react";
 import { motion, useAnimation } from "framer-motion";
 import AdminHeader from "components/AdminHeader";
-import { Outlet, useNavigate } from "react-router-dom";
+import { Outlet, useNavigate } from "react-router";
 import useUsers from "hooks/useUsers";
 import useAuth from "hooks/useAuth";
 
