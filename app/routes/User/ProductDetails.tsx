@@ -1,5 +1,5 @@
 import React, { useEffect, useState } from "react";
-import { useParams } from "react-router-dom";
+import { useParams } from "react-router";
 import ProductFullDetails from "components/Productfulldetails";
 import FeaturedProductCard from "components/FeaturedProductCard";
 import useProducts from "hooks/useProducts";

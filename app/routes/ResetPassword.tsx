@@ -1,5 +1,5 @@
 import React, { useState } from "react";
-import { useSearchParams } from "react-router-dom";
+import { useSearchParams } from "react-router";
 import useAuth from "hooks/useAuth";
 import Alert from "components/Alert";
 import { useMutation } from "@tanstack/react-query";
